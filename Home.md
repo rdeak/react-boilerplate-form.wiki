@@ -18,10 +18,10 @@ TBD
 
 * [FormFieldRules](FormFieldRules)
 * [FormRules](FormRules)
-* [FormTemplate](FormTemplate)
+* [FormField](FormField)
 * [TextFormField](TextFormField)
 * [DateFormField](DateFormField)
 * [NumberFormField](NumberFormField)
-* [FormField](FormField)
 * [FormFieldValidator](FormFieldValidator)
 * [FormValidator](FormValidator)
+* [FormTemplate](FormTemplate)
