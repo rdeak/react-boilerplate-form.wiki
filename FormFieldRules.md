@@ -76,23 +76,27 @@ const options = fieldRules.getFieldOptions();
 
 ## validateField
 
-executes all validators for a given field, field name is mandatory
+executes all validators for a given field, field name is mandatory, returns promise
 
 ```javascript
 import {FormFieldRules, FormField} from 'react-boilerplate-form';
 const field = new FormField('A').addValidator(()=>false, 'some error message');
 const fieldRules = new FormFieldRules(new FormField('A'));
-const options = fieldRules.validateField('A');
+fieldRules.validateField('A').then(
+   isValid => console.log('validation status: ' + isValid);
+);
 ```
 
 ## validateFields
 
-executes all validators for all fields
+executes all validators for all fields, return promise
 
 ```javascript
 import {FormFieldRules, FormField} from 'react-boilerplate-form';
 const fieldA = new FormField('A').addValidator(()=>false, 'some error message');
 const fieldA = new FormField('B').addValidator(()=>false, 'some other error message');
 const fieldRules = new FormFieldRules(new FormField('A'), new FormField('B'));
-const options = fieldRules.validateFields('A');
+fieldRules.validateFields('A').then(
+   isValid => console.log('validation status: ' + isValid);
+);
 ```
