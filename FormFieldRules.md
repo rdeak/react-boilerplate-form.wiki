@@ -89,7 +89,7 @@ fieldRules.validateField('A').then(
 
 ## validateFields
 
-executes all validators for all fields, return promise
+executes all validators for all fields, returns promise
 
 ```javascript
 import {FormFieldRules, FormField} from 'react-boilerplate-form';
