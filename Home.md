@@ -1,3 +1,7 @@
+# API
+
+This wiki contains complete API description with examples
+
 # Components
 
 * [Form](Form)
@@ -5,8 +9,8 @@
 * [Select](Select)
 * [Textarea](Textarea)
 * [Errors](Errors)
-* [Group](group)
-* [Profile](profile)
+* [Group](Group)
+* [Profile](Profile)
 
 # Rules
 
