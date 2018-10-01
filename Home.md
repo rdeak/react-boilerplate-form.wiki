@@ -6,7 +6,7 @@ TBD
 
 This wiki contains complete API description with examples
 
-# Components
+### Components
 
 * [Form](Form)
 * [Input](Input)
@@ -16,7 +16,7 @@ This wiki contains complete API description with examples
 * [Group](Group)
 * [Profile](Profile)
 
-# Rules
+### Rules
 
 * [FormFieldRules](FormFieldRules)
 * [FormRules](FormRules)
