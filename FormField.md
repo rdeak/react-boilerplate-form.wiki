@@ -7,7 +7,7 @@ Rules is defined by two categories:
 * validators
 * decorators
 
-Field can be ingnored onSubmitCallback (e.g. for confirm password field)
+Field can be ignored onSubmitCallback (e.g. for confirm password field)
 
 # API
 
